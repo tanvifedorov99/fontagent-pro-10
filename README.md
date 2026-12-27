@@ -62,3 +62,4 @@ Point it at one watched folder and let duplicate detection run once before you a
 Fontagent Pro 10 is a product of its respective vendor, and trademark rights belong to the owner. This page is an independent write-up based on practitioner experience. Behaviour can differ across builds, so check the official documentation for your version.
 
 <!-- m:1d1c0cd558 -->
+
